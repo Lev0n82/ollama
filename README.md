@@ -1,12 +1,64 @@
 <p align="center">
   <a href="https://ollama.com">
-    <img src="https://github.com/ollama/ollama/assets/3325447/0d0b44e2-8f4a-4e99-9b52-a5c1c741c8f7" alt="ollama" width="200"/>
+    <img src="docs/logo-mark.svg" alt="ollama" width="184"/>
   </a>
 </p>
 
+<div align="center">
+
 # Ollama
 
-Start building with open models. Access the latest releases locally or in the cloud with complete privacy.
+**Start building with open models.**
+
+*Access the latest releases locally or in the cloud with complete privacy.*
+
+</div>
+
+<div align="center">
+
+[![Stars](https://img.shields.io/github/stars/Lev0n82/ollama?style=flat-square&logo=github&label=stars)](https://github.com/Lev0n82/ollama/stargazers) [![Forks](https://img.shields.io/github/forks/Lev0n82/ollama?style=flat-square&logo=github&label=forks)](https://github.com/Lev0n82/ollama/forks) [![Open issues](https://img.shields.io/github/issues/Lev0n82/ollama?style=flat-square&logo=github&label=issues)](https://github.com/Lev0n82/ollama/issues) [![Latest upstream release](https://img.shields.io/github/v/release/ollama/ollama?style=flat-square&color=0fba84&label=release)](https://github.com/ollama/ollama/releases) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE) [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=flat-square)](https://ollama.com/download) [![Status](https://img.shields.io/website?url=https%3A%2F%2Follama.com&up_message=online&label=status&up_color=0fba84&style=flat-square)](https://ollama.com)
+
+</div>
+
+<div align="center">
+
+**[Website](https://ollama.com)** &nbsp;&middot;&nbsp; **[Download](https://ollama.com/download)** &nbsp;&middot;&nbsp; **[Models](https://ollama.com/models)** &nbsp;&middot;&nbsp; **[Documentation](https://docs.ollama.com)** &nbsp;&middot;&nbsp; **[Discord](https://discord.gg/ollama)** &nbsp;&middot;&nbsp; **[X (Twitter)](https://x.com/ollama)** &nbsp;&middot;&nbsp; **[Reddit](https://reddit.com/r/ollama)** &nbsp;&middot;&nbsp; **[Upstream](https://github.com/ollama/ollama)**
+
+<sub>Built with <a href="https://github.com/ollama/ollama/blob/main/go.mod">Go</a> &middot; <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> &middot; CMake &middot; TypeScript (desktop app) &nbsp;&mdash;&nbsp; <a href="https://github.com/Lev0n82/ollama">Lev0n82/ollama</a>, an updated fork of <a href="https://github.com/ollama/ollama">ollama/ollama</a></sub>
+
+</div>
+
+<table border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td align="center" rowspan="3"><strong>Works<br/>with</strong></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/claude-code"><img src="docs/integrations/claude-code.png" width="34" alt="Claude Code"/><br/><sub>Claude Code</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/codex"><img src="docs/integrations/codex-cli.png" width="34" alt="Codex CLI"/><br/><sub>Codex CLI</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/openclaw"><img src="docs/integrations/openclaw.png" width="34" alt="OpenClaw"/><br/><sub>OpenClaw</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/opencode"><img src="docs/integrations/opencode.png" width="34" alt="OpenCode"/><br/><sub>OpenCode</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/hermes"><img src="docs/integrations/hermes-agent.png" width="34" alt="Hermes Agent"/><br/><sub>Hermes Agent</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/hermes-desktop"><img src="docs/integrations/hermes-desktop.png" width="34" alt="Hermes Desktop"/><br/><sub>Hermes Desktop</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/droid"><img src="docs/integrations/droid.png" width="34" alt="Droid"/><br/><sub>Droid</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/pi"><img src="docs/integrations/pi.png" width="34" alt="Pi"/><br/><sub>Pi</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/cline"><img src="docs/integrations/cline.png" width="34" alt="Cline"/><br/><sub>Cline</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/copilot-cli"><img src="docs/integrations/copilot-cli.png" width="34" alt="Copilot CLI"/><br/><sub>Copilot CLI</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/oh-my-pi"><img src="docs/integrations/oh-my-pi.png" width="34" alt="Oh My Pi"/><br/><sub>Oh My Pi</sub></a></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com/integrations/deepseek-harness"><img src="docs/integrations/deepseek-harness.png" width="34" alt="DeepSeek Harness"/><br/><sub>DeepSeek Harness</sub></a></td>
+    <td align="center" valign="top"><img src="docs/integrations/qwen-code.png" width="34" alt="Qwen Code"/><br/><sub>Qwen Code</sub></td>
+    <td align="center" valign="top"><a href="https://docs.ollama.com"><img src="docs/integrations/terminal.png" width="34" alt="Terminal"/><br/><sub>Terminal</sub></a></td>
+    <td></td>
+  </tr>
+</table>
+
+<em>Launch any of them with <code>ollama launch claude</code> &mdash; or run <code>ollama</code> and pick one.</em>
+
+> [!IMPORTANT]
+> **All new feature pull requests must target the `v2` branch.** Bug fixes for the current release may still go to `main`.
+>
+> See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution guidelines.
 
 ## Download
 
@@ -25,6 +77,8 @@ irm https://ollama.com/install.ps1 | iex
 ```
 
 or [download manually](https://ollama.com/download/OllamaSetup.exe)
+
+> The Windows installer in this fork now lets you **choose the install destination folder** during setup ([PR #20472](https://github.com/ollama/ollama/pull/20472), [issue #1](https://github.com/Lev0n82/ollama/issues/1)).
 
 ### Linux
 
@@ -84,6 +138,17 @@ ollama run gemma4
 ```
 
 See [ollama.com/library](https://ollama.com/library) for the full list.
+
+<details>
+<summary><strong>Featured models</strong> — as listed on <a href="https://ollama.com/models">ollama.com/models</a> (snapshot December 2026)</summary>
+
+| Model | Model | Model |
+|-------|-------|-------|
+| [gemma4](https://ollama.com/library/gemma4) | [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) | [glm-5.4](https://ollama.com/library/glm-5.4) |
+| [qwen4](https://ollama.com/library/qwen4) | [glm-5.3](https://ollama.com/library/glm-5.3) | [qwen3.8](https://ollama.com/library/qwen3.8) |
+| [molmo3](https://ollama.com/library/molmo3) | [medgemma2](https://ollama.com/library/medgemma2) | [embeddinggemma-2](https://ollama.com/library/embeddinggemma-2) |
+
+</details>
 
 See the [quickstart guide](https://docs.ollama.com/quickstart) for more details.
 
@@ -149,6 +214,23 @@ console.log(response.message.content);
 - [Importing models](https://docs.ollama.com/import)
 - [Modelfile reference](https://docs.ollama.com/modelfile)
 - [Building from source](https://github.com/ollama/ollama/blob/main/docs/development.md)
+
+## Development
+
+Build Ollama from source (see [docs/development.md](docs/development.md)):
+
+```shell
+cmake -B build .
+cmake --build build --parallel 8
+./ollama serve
+```
+
+For quick Go-only iteration against an existing native payload:
+
+```shell
+go build .
+go run . serve
+```
 
 ## Community Integrations
 
@@ -356,3 +438,30 @@ console.log(response.message.content);
 - [Gentoo](https://github.com/gentoo/gentoo/tree/master/sci-ml/ollama)
 - [Flox](https://flox.dev/blog/ollama-part-one)
 - [Guix channel](https://codeberg.org/tusharhero/ollama-guix)
+
+---
+
+## Contributing
+
+Pull requests are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) first. In short:
+
+- PR titles use the `<package>: <short description>` format, where the description starts with a lowercase letter and completes the sentence: _"This changes Ollama to…"_
+- Non-trivial changes should be discussed in an issue before opening the PR.
+- [Community integrations](https://github.com/ollama/ollama#community-integrations) additions are PR-driven.
+
+For security vulnerabilities, please see [SECURITY.md](SECURITY.md) — do not disclose them publicly.
+
+> [!IMPORTANT]
+> **All new feature pull requests must target the `v2` branch.** Bug fixes for the current release may still go to `main`.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+**Maintained by [@Lev0n82](https://github.com/Lev0n82) as a fork of [ollama/ollama](https://github.com/ollama/ollama)** · product information sourced from [ollama.com](https://ollama.com) and [docs.ollama.com](https://docs.ollama.com)
+
+</div>
